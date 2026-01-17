@@ -1,0 +1,18 @@
+{
+    "name": "ブラックジャック",
+    "version": "1.0.0",
+    "min_players": 1,
+    "max_players": 6,
+    "description": "カジノの定番カードゲーム。21を目指してディーラーと勝負！",
+    "settings": {
+        "decks": 6,
+        "dealer_stand_on": 17,
+        "blackjack_payout": 1.5,
+        "surrender_allowed": true,
+        "split_allowed": true,
+        "double_down_allowed": true,
+        "insurance_allowed": false,
+        "max_splits": 3
+    },
+    "chip_values": [10, 25, 50, 100, 500]
+}
